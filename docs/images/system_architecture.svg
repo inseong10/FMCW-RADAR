@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="440" fill="#ffffff"/>
+
+  <!-- PC -->
+  <rect x="20" y="30" width="210" height="380" rx="10" fill="#f4f4f5" stroke="#8a8a8f" stroke-width="1.5"/>
+  <text x="125" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#222">개발 PC</text>
+  <rect x="40" y="90" width="170" height="56" rx="6" fill="#fff" stroke="#8a8a8f"/>
+  <text x="125" y="114" text-anchor="middle" font-size="13" fill="#222">RadarSimPy</text>
+  <text x="125" y="132" text-anchor="middle" font-size="12" fill="#555">레이더 신호 시뮬레이션</text>
+  <rect x="40" y="186" width="170" height="56" rx="6" fill="#fff" stroke="#8a8a8f"/>
+  <text x="125" y="210" text-anchor="middle" font-size="13" fill="#222">ADC 모사</text>
+  <text x="125" y="228" text-anchor="middle" font-size="12" fill="#555">int16 I/Q 양자화</text>
+  <rect x="40" y="282" width="170" height="56" rx="6" fill="#fff" stroke="#8a8a8f"/>
+  <text x="125" y="306" text-anchor="middle" font-size="13" fill="#222">UDP 송신</text>
+  <text x="125" y="324" text-anchor="middle" font-size="12" fill="#555">chirp당 패킷 1개</text>
+  <line x1="125" y1="146" x2="125" y2="184" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="125" y1="242" x2="125" y2="280" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Board -->
+  <rect x="270" y="20" width="670" height="400" rx="10" fill="none" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="290" y="44" font-size="15" font-weight="700" fill="#222">Zybo Z7-10 (Zynq-7010)</text>
+
+  <!-- PS -->
+  <rect x="290" y="60" width="630" height="160" rx="8" fill="#eaf2fb" stroke="#3b6ea8" stroke-width="1.5"/>
+  <text x="306" y="84" font-size="14" font-weight="700" fill="#1f4f86">PS</text>
+  <text x="332" y="84" font-size="12" fill="#1f4f86">ARM Cortex-A9 ×2 · PetaLinux · 연속 수신기</text>
+
+  <rect x="305" y="120" width="110" height="64" rx="6" fill="#fff" stroke="#3b6ea8"/>
+  <text x="360" y="147" text-anchor="middle" font-size="13" fill="#222">수신 ·</text>
+  <text x="360" y="165" text-anchor="middle" font-size="13" fill="#222">프레임 조립</text>
+
+  <rect x="435" y="120" width="90" height="64" rx="6" fill="#fff" stroke="#3b6ea8"/>
+  <text x="480" y="147" text-anchor="middle" font-size="13" fill="#222">Hann 창</text>
+  <text x="480" y="165" text-anchor="middle" font-size="12" fill="#555">정수 Q30</text>
+
+  <rect x="545" y="120" width="120" height="64" rx="6" fill="#fff" stroke="#3b6ea8" stroke-width="2"/>
+  <text x="605" y="147" text-anchor="middle" font-size="13" font-weight="700" fill="#222">2D FFT</text>
+  <text x="605" y="165" text-anchor="middle" font-size="12" fill="#555">FFTW 또는 PL</text>
+
+  <rect x="685" y="120" width="100" height="64" rx="6" fill="#fff" stroke="#3b6ea8"/>
+  <text x="735" y="147" text-anchor="middle" font-size="13" fill="#222">CA-CFAR</text>
+  <text x="735" y="165" text-anchor="middle" font-size="12" fill="#555">표적 검출</text>
+
+  <rect x="805" y="120" width="100" height="64" rx="6" fill="#fff" stroke="#3b6ea8"/>
+  <text x="855" y="147" text-anchor="middle" font-size="13" fill="#222">검출 출력</text>
+  <text x="855" y="165" text-anchor="middle" font-size="12" fill="#555">거리 · 속도</text>
+
+  <line x1="415" y1="152" x2="433" y2="152" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="525" y1="152" x2="543" y2="152" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="665" y1="152" x2="683" y2="152" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="785" y1="152" x2="803" y2="152" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- PL -->
+  <rect x="290" y="260" width="630" height="150" rx="8" fill="#fdf0e6" stroke="#c26a1e" stroke-width="1.5"/>
+  <text x="306" y="284" font-size="14" font-weight="700" fill="#9a4f10">PL</text>
+  <text x="332" y="284" font-size="12" fill="#9a4f10">FPGA · 100 MHz · FFT 가속기 (E14)</text>
+
+  <text x="306" y="326" font-size="12" fill="#555">Range FFT 128회</text>
+  <text x="306" y="346" font-size="12" fill="#555">→ PL 내부 전치</text>
+  <text x="306" y="366" font-size="12" fill="#555">→ Doppler FFT 128회</text>
+  <text x="306" y="390" font-size="11" fill="#888">Q1.15 고정소수점 · CPU 모델과 비트 동일</text>
+
+  <rect x="545" y="308" width="120" height="60" rx="6" fill="#fff" stroke="#c26a1e"/>
+  <text x="605" y="334" text-anchor="middle" font-size="13" fill="#222">DMA 입출력</text>
+  <text x="605" y="352" text-anchor="middle" font-size="12" fill="#555">MM2S / S2MM</text>
+
+  <rect x="710" y="296" width="190" height="46" rx="6" fill="#fff" stroke="#c26a1e" stroke-width="2"/>
+  <text x="805" y="316" text-anchor="middle" font-size="13" font-weight="700" fill="#222">128-point FFT</text>
+  <text x="805" y="333" text-anchor="middle" font-size="11" fill="#555">7단 스트리밍 버터플라이</text>
+
+  <rect x="710" y="356" width="190" height="44" rx="6" fill="#fff" stroke="#c26a1e"/>
+  <text x="805" y="375" text-anchor="middle" font-size="13" fill="#222">프레임 RAM 64 KiB</text>
+  <text x="805" y="391" text-anchor="middle" font-size="11" fill="#555">중간 결과 보관 · 전치</text>
+
+  <line x1="665" y1="326" x2="708" y2="320" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="708" y1="376" x2="665" y2="352" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="790" y1="342" x2="790" y2="354" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="820" y1="356" x2="820" y2="344" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <!-- PS <-> PL -->
+  <line x1="590" y1="186" x2="590" y2="306" stroke="#444" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="620" y1="306" x2="620" y2="186" stroke="#444" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="630" y="232" font-size="12" fill="#444">AXI DMA</text>
+  <text x="630" y="248" font-size="11" fill="#666">프레임당 1회</text>
+
+  <!-- UDP link -->
+  <path d="M210,310 L250,310 L250,152 L303,152" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="230" y="302" font-size="12" fill="#444" text-anchor="middle">UDP</text>
+
+</svg>
