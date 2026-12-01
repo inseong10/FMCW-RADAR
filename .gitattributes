@@ -1,3 +1,14 @@
 *.sh text eol=lf
 *.tcl text eol=lf
 *.rspb binary
+
+# GitHub language statistics focus on the PS/PL implementation.
+# Keep supporting tools, experiment evidence, and host tests out of the totals.
+tools/** linguist-detectable=false
+benchmarks/** linguist-detectable=false
+docs/** linguist-detectable=false
+src/PS/receiver/tests/** linguist-detectable=false
+
+# Vivado build scripts and constraints support the RTL implementation.
+*.tcl linguist-detectable=false
+*.xdc linguist-detectable=false
