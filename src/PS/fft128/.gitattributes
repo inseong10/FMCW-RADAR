@@ -1,3 +1,0 @@
-*.sh text eol=lf
-native_core.h text eol=lf
-native_receiver.c text eol=lf

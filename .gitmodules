@@ -1,3 +1,0 @@
-[submodule "src/PL/fft32-dit-butterfly"]
-	path = src/PL/fft32-dit-butterfly
-	url = https://github.com/AhmedAalaaa/32-point-FFT-Verilog-design-based-DIT-butterfly-algorithm.git

@@ -1,27 +1,14 @@
-# Experiment records
+# Repository scope
 
-When changing processing logic, architecture, clocks, data-transfer interfaces,
-buffering, numeric precision, or measurement scope, update `docs/experiment_log.md`
-in the same working change.
+The board experiments are finished. This repository keeps only the final algorithm code
+(window, FFT, CFAR; PS receiver and PL RTL), its reference models and portable tests.
 
-The experiment journal is for changes affecting correctness, performance or
-resource use. Do not create experiment entries or report artifacts for script
-syntax/compatibility fixes, path corrections, file copies or routine environment
-setup that do not change processing logic or measurement conditions.
-
-- Assign a stable experiment ID. Record the problem, hypothesis, changed files
-  and parameters, test command, measured scope, result, interpretation and next step.
-- Separate board measurements, user-reported console evidence, simulation results
-  and cycle-derived estimates. Never fill a missing measurement with a prediction.
-- Preserve logic/performance experiment failures and superseded conclusions. Keep
-  historical measured results unchanged and link later experiments instead.
-- Retain compact evidence under `benchmarks/reports/<date>-<experiment>/` and exact
-  source/configuration identities. Build projects and firmware binaries stay in
-  ignored `build/`; record their paths and hashes when available.
-- Record missing raw files and unverified build/board status explicitly. Store
-  new measurements in separate result directories. Document confounding changes
-  when multiple variables are changed together.
-- Keep the experiment index and current-status links up to date. Documentation
-  edits alone do not require repeating hardware builds or performance tests.
-- Use target-compatible Tcl constructs for Vivado scripts, with cleanup and
-  preserved error options. Host support alone does not establish compatibility.
+- The full history (experiment scripts, board deployment tools, raw measurements, reports)
+  is preserved at tag `archive/full-before-cleanup` (commit `0be66ce`). Recover files from
+  there instead of recreating them.
+- `docs/experiment_log.md` is the historical record. Do not rewrite past results; its links
+  to `benchmarks/reports/...` and removed scripts resolve at the archive tag.
+- When changing processing logic or numeric behaviour, keep the reference models
+  (`native_core.c`, `cfar_reference.py`, `receiver_numpy.py`) and tests in agreement and
+  note the change in `docs/experiment_log.md`. Never present a prediction as a measurement.
+- Build outputs stay in ignored `build/`.

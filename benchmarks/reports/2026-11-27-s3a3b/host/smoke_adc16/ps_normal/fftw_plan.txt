@@ -1,3 +1,0 @@
-(dft-rank>=2/1
-  (dft-direct-128-x128 "n1fv_128_avx")
-  (dft-direct-128-x128 "n1fv_128_avx"))

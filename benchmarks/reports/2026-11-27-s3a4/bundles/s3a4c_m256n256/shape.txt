@@ -1,2 +1,0 @@
-pulses=256
-samples=256
